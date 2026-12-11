@@ -24,6 +24,30 @@
           "value": "求一个对所有输入都停机的统一算法，由有限生成元算出非负整数加法半群的最小有理矩阵实现阶数。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty list generates the trivial submonoid. The exponent zero yields the identity for every positive size. Semigroups with an infinite complement are included.",
+        "correspondence": {
+          "conclusion": "There is one total computable function taking such lists to the smallest positive realizing size. The output is attained and no smaller admissible size can realize the same submonoid.",
+          "correspondence": "Additive closure models generation, entrywise rational casts express integral powers, and the pointwise biconditional expresses equality of exponent sets. Leastness in Lean includes both attainment and minimality.",
+          "definitions": "The exponent semigroup records exactly the exponents with entrywise integral matrix powers. The matricial dimension is the least positive size of a rational square matrix giving that exponent semigroup.",
+          "hypotheses": "The input is an arbitrary finite list of nonnegative integers under the paper’s zero-containing semigroup convention. Neither cofiniteness, relative primality, nor a nonempty list is assumed.",
+          "reviewer": "site-review-vcM3lefnOnC5FSnxQJvVIdsMD9it3NQHPs4S_E3O05A",
+          "scope": "The frozen proposition formalizes the general computation question originally posed by Chhabra and Garcia. The subsequent exact value for one fixed input and the fixed-dimension classifications address distinct questions.",
+          "source_statement": "Problem Eight dot One on page fourteen asks for a method to compute the matricial dimension of a semigroup. Page two explicitly frames the subject as exact computation for an arbitrary semigroup of natural numbers."
+        },
+        "dependencies": "The frozen declaration uses Mathlib computability, additive closure, natural exponents, matrices, integer casts, and leastness. The earlier published realizability bound is explanatory background.",
+        "domains": "All additive submonoids of the natural numbers are covered by finite generating lists. Sizes are positive natural numbers, matrix entries are rational, and integer witnesses express entrywise integrality.",
+        "evidence": {
+          "audit_sha256": "b0ced525f5a1c3acaa9b71dc4677b1e8895b0acbf7793cc7c63e9f8788c45b79",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1005c45239df6d01e5f61348e79bd733eda1e6033e2078b82a234e207a91bf0a"
+        },
+        "nonvacuity": "The source gives realizability bounds for semigroups with positive elements and explicitly includes the dimension-one case of the trivial semigroup. These existence facts do not provide the required uniform exact computation.",
+        "preparer": "site-publication-9e03e5a90ee80bcd7cacb8ef53c88d6aa8e10ad5",
+        "reviewer": "site-review-vcM3lefnOnC5FSnxQJvVIdsMD9it3NQHPs4S_E3O05A",
+        "source_sha256": "28e380e053baff281b274f3f67ed7e10c12dd2345814b77ba215c1f398de66c9",
+        "target_digest": "91125789542352da87b2fc967e20bf5afbb0457ca5218e18c674c0212a74681c"
+      },
       "source": {
         "authors": [
           "Arsh Chhabra",
@@ -35,7 +59,7 @@
         "revision": "9e03e5a90ee80bcd7cacb8ef53c88d6aa8e10ad5",
         "sha256": "28e380e053baff281b274f3f67ed7e10c12dd2345814b77ba215c1f398de66c9"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "91125789542352da87b2fc967e20bf5afbb0457ca5218e18c674c0212a74681c"
     }
   }
